@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Build artifacts / binaries
+nbody_cpu
+nbody_gpu
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CUDA / build dirs
+build/
+bin/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# GPU variant binaries (see Makefile)
+nbody_naive
+nbody_tiled
+nbody_unrolled
+
+# Profiler output
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+results/ncu_*.txt
+
+# Scratch / temp files
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
